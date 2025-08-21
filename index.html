@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio Website</title>
+
+  <!-- FontAwesome Link -->
+  <link 
+    rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body> 
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="" class="logo">
+                <ul id="sidemenu">
+                   <li><a href="#header">Home</a></li>
+                   <li><a href="#about">About</a></li>
+                   <li><a href="#services">Services</a></li>
+                   <li><a href="#portfolio">Portfolio</a></li>
+                   <li><a href="#contact">contact</a></li>
+                   <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+              <p>Software-developer#Fashon D£signer</p>
+              <h1>Hi, I'm <span>Adebola</span><br>From Nigerian</h1>
+            </div>
+        </div>
+    </div>
+    <!-------------about ----------->
+    <div id="about">
+      <div class="container">
+         <div class="row">
+            <div class="about-col-1">
+              <img src="image/user.jpg">
+            </div>
+            <div class="about-col-2">
+               <h1 class="sub-title">About Me</h1>
+               <p><h4>We believe fashion is more than clothing - it is culture, creativity, and confidence. Founded by <strong>AD£NIJI QUAR££B AD£BOLA</strong>, our tradition with modern elegance, specializing in native caps, custom designs, and ready-to-wear collections.
+                 Every piece is crafted with passion, precision, and detail, ensuring our clients standout at every occasion. from weddings to everyday wear, we create outfits that reflect individuality and style. At AD£BOLA FASHION, you don't wear clothes - you wear creativity, culture, and confidence.</h4></p>
+
+               <div class="tab-titles">
+                   <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                   <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                   <p class="tab-links" onclick="opentab('education')">Education</p>
+               </div> 
+               <div class="tab-contents active-tab" id="skills">
+                   <ul>
+                      <li><span>Soft/Ware</span><br>Developing Web/Site interfaces</li>
+                      <li><span>Fashon</span><br>Fashon D£siner </li>
+                      <li><span>Web Developer</span><br>Web app Development</li>
+                      <li><span>Front£nd</span><br>Html/Css React</li>
+                   </ul>
+               </div>
+               <div class="tab-contents" id="experience">
+                   <ul>
+                      <li><span>2024 - Current</span><br>Soft/Ware Developer</li>
+                      <li><span>2015 - 2025</span><br>Fashon D£siner </li>
+                      <li><span>2024 - 2025</span><br>GoMyCoDe at Ikeja Hacker-spaces</li>
+                   </ul>
+               </div>
+               <div class="tab-contents" id="education">
+                   <ul>
+                      <li><span>2020</span><br>State Senior High School Ikeja-Lagos</li>
+                      <li><span>2020</span><br>Sciences Student</li>
+                      <li><span>2024</span><br>GoMyCoDe Academy Yaba-Lagos</li> 
+                   </ul>
+               </div>
+            </div>
+         </div>
+      </div>
+    </div>
+<!-- ----------services------- -->
+ <div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fas fa-hat-cowboy"></i>
+                <h2>YORUBA NATIVE CAPS</h2>
+                <p><h3>Handcrafted caps with premium fabrics, blending culture with contemporary fashion, from weddings to corporate events, we design outfits that make you stand out.</h3></p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                
+                <i class="fas fa-wand-magic-sparkles"></i> 
+                <h2>CUSTOM ORD£R</h2>
+                <p><h3>We create unique, made-to-order fashion pieces tailored to your personal style and occasion and get personalized style advice to match outfits and accessories perfectly.</h3></p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+            
+                <i class="fas fa-gem"></i>
+                <h2>AD£BOLA Fashon</h2>
+                <p><h3>We specialize in creating timeless Yoruba native caps, custom outfits, and ready-to-wear collections that bring culture you need a statement piece for a special event or everyday wear, our services are tailored to make you stand out with confidence.</h3></p>
+                <a href="#">Learn more</a>
+            </div>
+        </div>
+    </div>
+ </div>
+ <!-----------portfolio------------>
+ <div id="portfolio">
+    <div class="container">
+       <h1 class="sub-title">My Work</h1>
+       <div class="work-list">
+           <div class="work">
+               <img src="image/work-1.jpg">
+               <div class="layer">
+                   <h3>ASO-OKE YORUBA VELVET CAP</h3>
+                   <p>Aso ofi styles-each piece is a celebration of YORUBA heritage and craftsmanship. Whether you're attending a wedding, or simply elevating your everyday look,Kindly Send us a DM on whatsapp by clicking the <strong>WHATSAPP</strong> icon.
+                   </p>
+                      <a href="https://wa.me/2347032031929" target="_blank"><i class="fab fa-whatsapp"></i></a>
+               </div>
+           </div>
+           <div class="work">
+               <img src="image/work-2.jpg">
+                <div class="layer">
+                   <h3>NATIV£ ASO-OK£ CAP</h3>
+                   <p>Get your Native aso Oke Fila cap, is Available in diffrent colors To order, Kindly Send us a DM on whatsapp by clicking the <strong>WHATSAPP</strong> icon.</p>
+                      <a href="https://wa.me/2347032031929" target="_blank"><i class="fab fa-whatsapp"></i></a>
+               </div>
+           </div>
+           <div class="work">
+               <img src="image/work-3.jpg">
+                <div class="layer">
+                   <h3>STUNNING YORUBA-CAP</h3>
+                   <p>Stunning yoruba cap for Owambe parties, These caps are available in diffrent designs and colors kindly click the <strong>TIKTOK</strong> icon to see more and follow us.</p>
+                     <a href="https://www.tiktok.com/@adebolabadeniji" target="_blank"><i class="fab fa-tiktok"></i></a>
+               </div>
+           </div>
+       </div>
+        <a href="#" class="btn">See more</a>
+    </div>
+ </div>
+ <!------------contact---------->
+ <div class="contact"> 
+     <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fas fa-paper-plane"></i>quareebadeniji@gmail.com</p>
+                <p><i class="fas fa-user-plus"></i>Follow me on social media</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com"><i class="fa fa-facebook"></i></a>
+                    <a href=""><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.tiktok.com/@adebolabadeniji" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://wa.me/2347032031929" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <a href="image/my-cv.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+
+                <form
+                action="https://formsubmit.co/quareebadeniji@gmail.com" method="POST">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="text" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+     </div>
+     <div class="copyright">
+         <p>Copyright @ ADEBOLA. Softwar£-Dev£lop£r <i class="fas fa-heart"></i> Fashon-D£sign£r</p>
+     </div>
+
+ </div>
+
+
+
+
+
+    <script>
+
+        var tablinks = document.getElementsByClassName("tab-links")
+        var tabcontents = document.getElementsByClassName("tab-contents")
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link"); 
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+
+    </script> 
+
+    <script>
+
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu(){
+            sidemenu.style.right = "0";
+        }
+        function closemenu(){
+            sidemenu.style.right = "-200px";
+        }
+
+    </script>
+
+</body>
+</html>
